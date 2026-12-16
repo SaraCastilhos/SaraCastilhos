@@ -1,13 +1,15 @@
-### Olá, eu sou a Sara Castilhos 👋
+<p align="left">
+  <img src="./greeting.svg" alt="Olá, eu sou a Sara Castilhos" />
+</p>
 
-Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro Lobato (CIMOL), em Taquara/RS. Tenho interesse em **Desenvolvimento**, **Testes de Software (QA)** e **Design de Interfaces**, e busco estágio na área de TI.
+Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro Lobato (CIMOL), em Taquara/RS. Tenho interesse em **Desenvolvimento Web**, **Testes de Software (QA)** e **Design de Interfaces**, e busco estágio na área de TI.
 
 ---
 
 ### Projetos em destaque
 
-- **[INOVA — Plataforma de Orientação Profissional (TCC)](https://github.com/SaraCastilhos/INOVA)** · [Ver no ar](https://inova-kappa.vercel.app)  
-  Teste vocacional RIASEC (modelo O\*NET), guia com 80 profissões (dados da CBO e Novo CAGED), comunidade e moderação. Feito com Next.js, React, TypeScript e Supabase.
+- **[INOVA — Plataforma de Apoio à Orientação Profissional (v2)](https://github.com/SaraCastilhos/INOVA_v2)** · [Ver no ar](https://inovav2.vercel.app)  
+  Teste vocacional RIASEC sem barreira de cadastro, guia com 80 profissões (dados da CBO e Novo CAGED), cursos na região, comunidade e moderação. Feito com Next.js, React, TypeScript, Tailwind CSS e Supabase. *(Evolução da [versão original do TCC](https://github.com/SaraCastilhos/INOVA).)*
 
 - **[Sistema de Pesquisa de Satisfação — Hospital FHDOD](https://github.com/SaraCastilhos/Sistema-de-Pesquisa-de-Satisfacao)** · [Ver no ar](https://sistema-de-pesquisa-de-satisfacao-b.vercel.app)  
   Projeto Integrador (em dupla) desenvolvido para o contexto real de um hospital em Três Coroas/RS, propondo pesquisa por QR Code, ouvidoria e painel de indicadores, com testes automatizados (Jest, Supertest e Vitest). Feito com React, Node.js e PostgreSQL.
@@ -26,8 +28,8 @@ Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro L
 ### Tecnologias que venho praticando
 
 - **Linguagens:** C, Java, JavaScript, TypeScript e Python (básico)
-- **Web:** HTML5, CSS3, Bootstrap, React, Next.js e Node.js (Express)
-- **Bancos de dados:** PostgreSQL, MySQL e MongoDB
+- **Web:** HTML5, CSS3, Bootstrap, Tailwind CSS, React, Next.js e Node.js (Express)
+- **Bancos de dados:** PostgreSQL (Supabase), MySQL e MongoDB
 - **Testes e ferramentas:** Jest, Supertest, Vitest, Git, GitHub e Figma
 
 ---

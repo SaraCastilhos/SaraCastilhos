@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="68" viewBox="0 0 520 68" role="img" aria-label="Olá, eu sou a Sara Castilhos">
+  <defs>
+    <linearGradient id="pinkBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9a8d4" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.25" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#19131d" />
+      <stop offset="100%" stop-color="#211626" />
+    </linearGradient>
+    <clipPath id="reveal">
+      <rect x="44" y="14" width="0" height="40">
+        <animate
+          attributeName="width"
+          calcMode="discrete"
+          values="0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300;312;324;360"
+          dur="2.1s"
+          begin="0.2s"
+          fill="freeze" />
+      </rect>
+    </clipPath>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 19px;
+        font-weight: 600;
+        letter-spacing: 0.2px;
+      }
+    </style>
+  </defs>
+
+  <!-- Container card -->
+  <rect x="1" y="1" width="518" height="66" rx="12" fill="url(#bgGrad)" stroke="url(#pinkBorder)" stroke-width="1.2" />
+
+  <!-- Prompt symbol -->
+  <text x="22" y="41" class="mono" fill="#f472b6">&gt;</text>
+
+  <!-- Typed greeting -->
+  <g clip-path="url(#reveal)">
+    <text x="44" y="41" class="mono" fill="#fbcfe8">Olá, eu sou a Sara Castilhos</text>
+  </g>
+
+  <!-- Moving & blinking pink cursor -->
+  <rect x="44" y="23" width="9" height="22" rx="2" fill="#f472b6">
+    <animate
+      attributeName="x"
+      calcMode="discrete"
+      values="44;56;68;80;92;104;116;128;140;152;164;176;188;200;212;224;236;248;260;272;284;296;308;320;332;344;356;368;378"
+      dur="2.1s"
+      begin="0.2s"
+      fill="freeze" />
+    <animate
+      attributeName="opacity"
+      values="1;1;0;0"
+      keyTimes="0;0.49;0.5;1"
+      dur="1s"
+      begin="2.3s"
+      repeatCount="indefinite" />
+  </rect>
+</svg>
