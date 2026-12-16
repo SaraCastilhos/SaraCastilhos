@@ -28,9 +28,10 @@ Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro L
 ### Tecnologias que venho praticando
 
 - **Linguagens:** C, Java, JavaScript, TypeScript e Python (básico)
-- **Web:** HTML5, CSS3, Bootstrap, Tailwind CSS, React, Next.js e Node.js (Express)
+- **Web:** HTML5, CSS3, Bootstrap, Tailwind CSS, React, Next.js, Node.js (Express) e APIs REST
 - **Bancos de dados:** PostgreSQL (Supabase), MySQL e MongoDB
-- **Testes e ferramentas:** Jest, Supertest, Vitest, Git, GitHub e Figma
+- **Design:** Figma e Canva
+- **Ferramentas:** Git, GitHub, VS Code, Trello, Swagger e Google Colab
 
 ---
 
