@@ -1,6 +1,6 @@
 ### Olá, eu sou a Sara Castilhos 👋
 
-Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro Lobato (CIMOL), em Taquara/RS. Tenho interesse em **Desenvolvimento Web**, **Testes de Software (QA)** e **Design de Interfaces**, e busco estágio na área de TI.
+Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro Lobato (CIMOL), em Taquara/RS. Tenho interesse em **Desenvolvimento**, **Testes de Software (QA)** e **Design de Interfaces**, e busco estágio na área de TI.
 
 ---
 
