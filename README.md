@@ -9,7 +9,7 @@ Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro L
 ### Projetos em destaque
 
 - **[INOVA — Plataforma de Apoio à Orientação Profissional (v2)](https://github.com/SaraCastilhos/INOVA_v2)** · [Ver no ar](https://inovav2.vercel.app)  
-  Teste vocacional RIASEC sem barreira de cadastro, guia com 80 profissões (dados da CBO e Novo CAGED), cursos na região, comunidade e moderação. Feito com Next.js, React, TypeScript, Tailwind CSS e Supabase. *(Evolução da [versão original do TCC](https://github.com/SaraCastilhos/INOVA).)*
+  Teste vocacional RIASEC sem barreira de cadastro, guia com 80 profissões (dados da CBO e Novo CAGED), cursos na região, comunidade e moderação. Feito com Next.js, React, TypeScript, Tailwind CSS e Supabase. *(Evolução do [INOVA](https://github.com/SaraCastilhos/INOVA).)*
 
 - **[Sistema de Pesquisa de Satisfação — Hospital FHDOD](https://github.com/SaraCastilhos/Sistema-de-Pesquisa-de-Satisfacao)** · [Ver no ar](https://sistema-de-pesquisa-de-satisfacao-b.vercel.app)  
   Projeto Integrador (em dupla) desenvolvido para o contexto real de um hospital em Três Coroas/RS, propondo pesquisa por QR Code, ouvidoria e painel de indicadores, com testes automatizados (Jest, Supertest e Vitest). Feito com React, Node.js e PostgreSQL.
