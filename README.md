@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="./greeting.svg" alt="Olá, eu sou a Sara Castilhos" />
+  <img src="./greeting.svg" alt="Sara Amabili Castilhos" />
 </p>
 
 Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro Lobato (CIMOL), em Taquara/RS. Tenho interesse em **Desenvolvimento Web**, **Testes de Software (QA)** e **Design de Interfaces**, e busco estágio na área de TI.
