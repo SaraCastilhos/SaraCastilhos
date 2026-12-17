@@ -17,7 +17,7 @@ Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro L
 - **[A Fuga da Masmorra — RPG em C](https://github.com/SaraCastilhos/RPG-fuga-da-masmorra)**  
   Jogo de aventura em texto no terminal com exploração de salas, inventário, enigmas e múltiplos finais, desenvolvido em linguagem C.
 
-- **[Morary — Landing Page](https://github.com/SaraCastilhos/Morary_Projeto-de-Empreendedorismo)**  
+- **[Morary — Landing Page](https://github.com/SaraCastilhos/Morary_Projeto-de-Empreendedorismo)** · [Ver no ar](https://saracastilhos.github.io/Morary_Projeto-de-Empreendedorismo/)  
   Página de apresentação para projeto de Empreendedorismo com foco em layout responsivo e identidade visual (HTML, CSS e Bootstrap).
 
 - **[Catálogo de Filmes em React](https://github.com/SaraCastilhos/api-filme-react)** · [Ver no ar](https://api-filme-react-rust.vercel.app)  
