@@ -2,7 +2,7 @@
   <img src="./greeting.svg" alt="Sara Amabili Castilhos" />
 </p>
 
-Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro Lobato (CIMOL), em Taquara/RS. Tenho interesse em **Desenvolvimento Web**, **Testes de Software (QA)** e **Design de Interfaces**, e busco estágio na área de TI.
+Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro Lobato (CIMOL), em Taquara/RS. Tenho interesse em **Desenvolvimento de Sistemas (Full Stack)**, **Testes de Software (QA)** e **Design de Interfaces**, e busco estágio na área de TI.
 
 ---
 
@@ -37,5 +37,6 @@ Estudante de **Técnico em Informática** na Escola Técnica Estadual Monteiro L
 
 ### Contato
 
+- **Portfólio:** [sara-portfolio-snowy.vercel.app](https://sara-portfolio-snowy.vercel.app)
 - **LinkedIn:** [linkedin.com/in/sara-amabili-castilhos](https://www.linkedin.com/in/sara-amabili-castilhos)
 - **E-mail:** saraamabilicastilhos@gmail.com
